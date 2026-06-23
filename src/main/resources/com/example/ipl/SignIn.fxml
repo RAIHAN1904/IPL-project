@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane prefHeight="414.0" prefWidth="592.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.SignIn">
+    <Label layoutX="253.0" layoutY="58.0" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Sign In" />
+    <TextField fx:id="clubNameField" layoutX="161.0" layoutY="118.0" prefWidth="250" promptText="Club Name" />
+    <PasswordField fx:id="passwordField" layoutX="161.0" layoutY="155.0" prefWidth="250" promptText="Password" />
+    <PasswordField fx:id="confirmPasswordField" layoutX="161.0" layoutY="200.0" prefWidth="250" promptText="Confirm Password" />
+    <Button fx:id="submitButton" layoutX="161.0" layoutY="252.0" onAction="#handleSubmit" style="-fx-background-color: #00aaff; -fx-text-fill: white; -fx-padding: 10 20;" text="Submit" />
+    <Button fx:id="backButton" layoutX="318.0" layoutY="258.0" onAction="#goBackToLogin" style="-fx-background-color: #00aaff; -fx-text-fill: white;" text="Back to Login" />
+</Pane>

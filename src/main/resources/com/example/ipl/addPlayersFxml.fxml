@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="395.0" maxWidth="595.0" minHeight="0.0" minWidth="0.0" prefHeight="395.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.addPlayersFxml">
+   <children>
+      <Text layoutX="170.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Enter player details" wrappingWidth="214.936767578125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <HBox fx:id="nameContainer" layoutX="28.0" layoutY="98.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="countryContainer" layoutX="326.0" layoutY="98.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="ageContainer" layoutX="28.0" layoutY="152.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="clubContainer" layoutX="28.0" layoutY="213.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="heightContainer" layoutX="326.0" layoutY="152.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="positionContainer" layoutX="326.0" layoutY="213.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="jerseyNumberContainer" layoutX="28.0" layoutY="269.0" prefHeight="26.0" prefWidth="250.0" />
+      <HBox fx:id="salaryContainer" layoutX="326.0" layoutY="269.0" prefHeight="26.0" prefWidth="250.0" />
+      <Button fx:id="backButton" layoutX="355.0" layoutY="327.0" mnemonicParsing="false" onAction="#backManue" prefHeight="42.0" prefWidth="101.0" style="-fx-background-color: #f1c40f;" stylesheets="@styles.css" text="Go back" />
+      <Button fx:id="submitButton" layoutX="95.0" layoutY="327.0" mnemonicParsing="false" onAction="#submitFunction" prefHeight="42.0" prefWidth="101.0" style="-fx-background-color: #76d7c4;" text="Submit" />
+   </children>
+</AnchorPane>

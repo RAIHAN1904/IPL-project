@@ -1,0 +1,28 @@
+/* Yellow Button Styling */
+.yellow-button {
+    -fx-background-color: yellow; /* Yellow background */
+    -fx-text-fill: black; /* Black text for contrast */
+    -fx-font-size: 16px; /* Text size */
+    -fx-font-family: "Arial Bold"; /* Bold text */
+    -fx-border-color: black; /* Add a black border */
+    -fx-border-width: 3px; /* Border width */
+    -fx-border-radius: 5px; /* Rounded corners */
+    -fx-background-radius: 5px; /* Match background to border radius */
+    -fx-padding: 5 10; /* Padding for spacing */
+    -fx-cursor: hand; /* Hand cursor on hover */
+    -fx-alignment: center; /* Center-align text */
+    -fx-pref-width: 130px; /* Fixed button width */
+    -fx-pref-height: 40px; /* Fixed button height */
+}
+
+/* Hover Effect */
+.yellow-button:hover {
+    -fx-background-color: gold; /* Slightly darker yellow on hover */
+    -fx-border-color: darkorange; /* Dark orange border on hover */
+}
+
+/* Pressed Effect */
+.yellow-button:pressed {
+    -fx-background-color: goldenrod; /* Darker yellow for pressed state */
+    -fx-border-color: black; /* Retain black border */
+}

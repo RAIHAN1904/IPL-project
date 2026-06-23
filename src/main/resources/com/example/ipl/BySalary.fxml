@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="794.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.BySalaryController">
+    <TextField fx:id="minSalaryField" layoutX="120" layoutY="20" prefHeight="26.0" prefWidth="178.0" promptText="Minimum Salary" />
+    <TextField fx:id="maxSalaryField" layoutX="120" layoutY="60" prefHeight="26.0" prefWidth="178.0" promptText="Maximum Salary" />
+
+    <Button fx:id="searchButton" layoutX="120" layoutY="100" onAction="#onSearchButtonClicked" text="Search" />
+    <Button fx:id="resetButton" layoutX="252.0" layoutY="100" onAction="#resetButton" text="Reset" />
+    <Button fx:id="backButton" layoutY="1.0" onAction="#backButton" text="Go Back" />
+
+    <ListView fx:id="playerListView" layoutY="235.0" prefHeight="250.0" prefWidth="794.0" />
+
+    <ImageView fx:id="playerPhotoView" fitHeight="203.0" fitWidth="300.0" layoutX="494.0" layoutY="7.0" preserveRatio="true" />
+</AnchorPane>

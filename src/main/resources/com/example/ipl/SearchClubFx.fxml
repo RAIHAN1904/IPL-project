@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.RadialGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="401.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.SearchByClubController">
+   <children>
+      <Button fx:id="maximumSalaryButton" layoutX="201.0" layoutY="94.0" mnemonicParsing="false" onAction="#maximumSalary" text="Maximum Salary ">
+         <font>
+            <Font name="System Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="maximumAgeButton" layoutX="207.0" layoutY="155.0" mnemonicParsing="false" onAction="#MaximumAge" text="Maximum Age">
+         <font>
+            <Font name="Bank Gothic Light BT" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="maximumHeightButton" layoutX="192.0" layoutY="207.0" mnemonicParsing="false" onAction="#maximumHeight" text="Maximum Height">
+         <font>
+            <Font name="Bank Gothic Light BT" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="backButton" layoutX="254.0" layoutY="318.0" mnemonicParsing="false" onAction="#BackManu" text="Back">
+         <font>
+            <Font name="Bank Gothic Light BT" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="totalYearlySalaryButton" layoutX="178.0" layoutY="262.0" mnemonicParsing="false" onAction="#TotalYearlySalary" text="Total Yearly Salary">
+         <font>
+            <Font name="Bank Gothic Light BT" size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="146.0" layoutY="27.0" text="Select an Option">
+         <font>
+            <Font name="Bank Gothic Light BT" size="29.0" />
+         </font>
+         <textFill>
+            <RadialGradient centerX="0.5088495490825282" centerY="0.5946969335729426" cycleMethod="REFLECT" focusDistance="1.0" radius="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.006729475100942127">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.6729475100942126">
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+               </stops>
+            </RadialGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>
